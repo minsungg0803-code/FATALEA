@@ -1,5 +1,4 @@
-<meta charset="utf-8">
-<title>FATALEA</title>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 system-ui,-apple-system,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>FATALEA</title>
 <meta name="claude:search" content="FATALEA는 100개 스테이지를 돌파해 마왕 아르카나스를 쓰러뜨리는 픽셀아트 턴제 RPG다. 주사위로 스탯을 굴리고 코인 토스로 신성·타락을 정해 직업을 고르고, 클래스 보너스 스탯을 골라 스킬·카드·방어로 몬스터와 싸운다. 무기·방어구·칭호·속성 악세서리·아티팩트를 강화한다. 몬스터 애니메이션과 스킬 이펙트가 있고 세로·가로 화면을 모두 지원한다. 포켓몬식 턴제 전투, 도트 RPG.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Press+Start+2P&display=swap" rel="stylesheet">
@@ -308,6 +307,48 @@ input.name{width:100%;font:inherit;font-size:22px;padding:10px;background:var(--
 .tban .tt2 .rib{font-size:24px;margin-bottom:4px;display:block;width:max-content}
 .matbar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
 .fac{display:grid;gap:12px}
+.fseg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin:0 0 10px;padding:4px;background:#0009;border:2px solid #000;box-shadow:inset 0 0 0 1px #3b3157}
+.fseg button{font:inherit;color:var(--dim);background:none;border:0;padding:7px 4px 8px;display:grid;gap:1px;text-align:center;cursor:pointer;min-width:0}
+.fseg button b{font-weight:400;font-size:17px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fseg button span{font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fseg button.on{background:linear-gradient(#5a3a1e,#3a2410);box-shadow:inset 0 0 0 2px #c79a3a,inset 0 -3px 0 #2a1808}
+.fseg button.on b{color:var(--gold)}
+.fseg button:focus-visible,.fchips button:focus-visible{outline:2px solid var(--gold);outline-offset:1px}
+.fwin{background:linear-gradient(#1b1430ee,#120d22ee);border:2px solid #000;box-shadow:inset 0 0 0 2px #3b3157,0 0 0 1px #c79a3a55;padding:12px}
+.fhd p{font-size:15px;color:var(--dim);margin:2px 0 0;line-height:1.35}
+.fhd .rib{margin-bottom:6px}
+.fwal{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:10px -12px 0;padding:8px 12px;background:#0007;border-block:1px solid #2b2342}
+.fwal::-webkit-scrollbar{display:none}
+.fwal .rq{flex:none;white-space:nowrap}.fwal .rq b{font-weight:400;color:var(--ink)}
+.fwl{font-size:13px;color:var(--dim);flex:none;margin-right:2px}
+.flist{display:grid;gap:8px;margin-top:10px}
+.fchips{display:flex;gap:6px;flex-wrap:wrap}
+.fchips button{font:inherit;font-size:15px;color:var(--dim);background:#0009;border:1px solid #3b3157;padding:4px 12px 5px;cursor:pointer}
+.fchips button i{font-style:normal;font-size:12px;color:var(--gold)}
+.fchips button.on{color:var(--ink);border-color:#c79a3a;background:#3a2410}
+.shopi{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:6px 10px;align-items:center;background:#0008;border:1px solid #3b3157;padding:10px}
+.shopi .ib{grid-row:span 2;align-self:start;width:46px;height:46px;display:grid;place-items:center;background:radial-gradient(circle,color-mix(in srgb,var(--ic) 28%,#0b0918),#0b0918 70%);border:2px solid color-mix(in srgb,var(--ic) 70%,#000);box-shadow:0 0 0 1px #000}
+.shopi .ib .mi{width:16px;height:16px;margin:0}
+.shopi .ib .skl{width:auto}
+.shopi .tx{display:grid;gap:3px;min-width:0}
+.shopi .tx b{font-weight:400;font-size:17px}
+.shopi .tx>span{font-size:14px;color:var(--dim);line-height:1.3}
+.shopi .act{display:flex;justify-content:flex-end}
+.shopi .act .btn.sm{min-width:64px;justify-content:center}
+.shopi .cost{grid-column:2/4;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.shopi .cost .nt{font-size:13px;color:#ffb38a}
+.shopi .cost .rq{font-size:13px;padding:2px 6px}.shopi .cost .rq em{font-style:normal;font-size:12px}
+.shopi .cost .nt2{font-size:13px;color:var(--dim);margin-right:auto}.shopi .cost .nt2 b{font-weight:400;color:var(--gold)}
+.fhd p{margin:0}
+.shopi.done{opacity:.62}.shopi.locked .ib{filter:grayscale(.8)}
+.shopi .ownb{font-size:13px;color:var(--gold);border:1px solid #c79a3a88;padding:3px 8px;white-space:nowrap}
+.sellb{display:flex;gap:4px}.sellb .btn.sm{min-width:0!important;padding-inline:8px}
+.pips{display:inline-flex;gap:3px;vertical-align:middle;margin-right:4px}.pips i{width:10px;height:6px;background:#2b2342;box-shadow:0 0 0 1px #000}.pips i.on{background:var(--gold)}
+.fnote{display:flex;gap:10px;align-items:center;margin-top:4px;padding:10px;border:1px dashed #5a4a7a;background:#0006}
+.fnote>div{display:grid;gap:2px;min-width:0}.fnote b{font-weight:400;font-size:16px}.fnote span{font-size:14px;color:var(--dim)}
+.fnote.ok{border-color:#c79a3a}.fnote.ok b{color:var(--gold)}
+@media (min-width:760px){.flist{grid-template-columns:1fr 1fr;align-items:start}.flist>.fchips,.flist>.fnote{grid-column:1/-1}}
+@media (max-width:380px){.shopi{grid-template-columns:40px minmax(0,1fr) auto}.shopi .ib{width:40px;height:40px}.sellb .btn.sm{padding-inline:6px}}
 @media (min-width:760px){.fac{grid-template-columns:1fr 1fr;align-items:start}}
 /* 장비창 */
 .gearwrap{display:grid;gap:12px}
@@ -393,6 +434,17 @@ input.name{width:100%;font:inherit;font-size:22px;padding:10px;background:var(--
 #battle.bshk{animation:bshk .45s steps(6)}
 @keyframes bshk{17%{transform:translate(-10px,6px)}33%{transform:translate(9px,-7px)}50%{transform:translate(-7px,-5px)}67%{transform:translate(6px,6px)}83%{transform:translate(-3px,2px)}}
 .card .fr{background:radial-gradient(circle at 50% 44%,color-mix(in srgb,var(--rc) 38%,#1a1430) 0,#120e1f 72%)}
+.crev{position:absolute;left:50%;top:12%;z-index:30;display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;transform:translateX(-50%);animation:crevA 1.9s cubic-bezier(.2,.8,.3,1) both}
+.crev::before{content:"";position:absolute;left:50%;top:52%;width:260%;aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,color-mix(in srgb,var(--rc) 45%,transparent) 0,transparent 62%);z-index:-1;animation:crevB 1.9s ease-out both}
+.crev .card{width:clamp(92px,24vmin,148px)}
+.crev .fr{box-shadow:0 0 0 2px #000,0 0 18px var(--rc),0 0 48px color-mix(in srgb,var(--rc) 55%,transparent)}
+.crev .fr::after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 40%,#fff9 50%,transparent 60%);transform:translateX(-120%);animation:crevS 1.9s ease both;z-index:2}
+.crev .who{font-size:15px;color:var(--ink);background:#000b;border:1px solid color-mix(in srgb,var(--rc) 60%,#000);padding:2px 10px 3px;white-space:nowrap}
+.crev .cn{font-size:21px;color:var(--rc);text-shadow:2px 2px 0 #000,0 0 10px #000;white-space:nowrap}
+@keyframes crevA{0%{opacity:0;transform:translateX(-50%) translateY(26px) perspective(600px) rotateY(85deg) scale(.7)}16%{opacity:1;transform:translateX(-50%) perspective(600px) rotateY(0) scale(1.1)}26%{transform:translateX(-50%) scale(1)}76%{opacity:1;transform:translateX(-50%) scale(1)}100%{opacity:0;transform:translateX(-50%) translateY(-28px) scale(.9)}}
+@keyframes crevB{0%{opacity:0;scale:.3}20%{opacity:1;scale:1}100%{opacity:0;scale:1.3}}
+@keyframes crevS{0%,18%{transform:translateX(-120%)}42%,100%{transform:translateX(120%)}}
+@media (prefers-reduced-motion:reduce){.crev,.crev::before,.crev .fr::after{animation-duration:.01s;animation-delay:0s}.crev{animation:crevR 1.9s linear both}@keyframes crevR{0%,90%{opacity:1}100%{opacity:0}}}
 .cimg{position:absolute;inset:0;background:url(cards.png) 0 0/1900% 100% no-repeat;image-rendering:pixelated}
 .card .fr .st{z-index:1}
 .cimg.anim{background-image:url(cards_anim.png);background-size:1200% 500%;animation:canim 1.2s steps(12) infinite}
@@ -1450,10 +1502,30 @@ function ask(text,yes,{ok='확인',no='취소',danger=false}={}){const m=modal(`
 /* ===== 타이틀 ===== */
 function title(){
   show('title');const t=$('#title');
-  t.innerHTML=`<canvas class="bg"></canvas><div class="mon king pix"></div><div class="vig"></div><div class="logo"><b>FATALEA</b><span>100개의 시련 끝, 마왕의 왕좌로</span></div><div class="menu"><button class="btn gold" id="tStart">모험 시작</button><button class="btn" id="tHow">게임 방법</button></div><div class="ver px">v2.0</div>`;
+  t.innerHTML=`<canvas class="bg"></canvas><div class="mon king pix"></div><div class="vig"></div><div class="logo"><b>FATALEA</b><span>100개의 시련 끝, 마왕의 왕좌로</span></div><div class="menu"><button class="btn gold" id="tStart">모험 시작</button><button class="btn" id="tHow">게임 방법</button><button class="btn" id="tInst" hidden>앱으로 설치</button></div><div class="ver px">v2.0</div>`;
   requestAnimationFrame(()=>{drawBG($('canvas',t),14,200);const k=$('.king',t);const sz=Math.min(t.clientWidth*.8,t.clientHeight*.62,520);monSpr(k,'100',sz);k.style.opacity=.55});
-  $('#tStart').onclick=slotPick;$('#tHow').onclick=howTo;
+  $('#tStart').onclick=slotPick;$('#tHow').onclick=howTo;$('#tInst').onclick=pwaInstall;pwaBtn();
 }
+
+/* ===== 앱 설치 (GitHub Pages 같은 https 주소에서만) ===== */
+const PWA={ok:(location.protocol==='https:'||location.hostname==='localhost')&&!window.claude&&window.top===window,ev:null,
+  alone:()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true,
+  ios:/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)};
+if(PWA.ok){
+  const hd=document.head,add=(t,a)=>{const e=document.createElement(t);for(const k in a)e.setAttribute(k,a[k]);hd.appendChild(e)};
+  add('link',{rel:'manifest',href:'manifest.webmanifest'});add('link',{rel:'apple-touch-icon',href:'icons/apple-touch-icon.png'});
+  add('meta',{name:'theme-color',content:'#0c0716'});add('meta',{name:'apple-mobile-web-app-capable',content:'yes'});add('meta',{name:'mobile-web-app-capable',content:'yes'});
+  add('meta',{name:'apple-mobile-web-app-status-bar-style',content:'black-translucent'});add('meta',{name:'apple-mobile-web-app-title',content:'FATALEA'});
+  if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();PWA.ev=e;pwaBtn()});
+  addEventListener('appinstalled',()=>{PWA.ev=null;pwaBtn()});
+}
+function pwaBtn(){const b=document.getElementById('tInst');if(b)b.hidden=!PWA.ok||PWA.alone()}
+function pwaInstall(){
+  if(PWA.ev){const e=PWA.ev;PWA.ev=null;e.prompt();e.userChoice.then(r=>{if(r.outcome!=='accepted')PWA.ev=e;pwaBtn()}).catch(()=>{});return}
+  const steps=PWA.ios?['Safari 아래쪽(아이패드는 위쪽)의 <b>공유</b> 버튼을 눌러.','<b>홈 화면에 추가</b>를 골라.','오른쪽 위 <b>추가</b>를 누르면 홈 화면에 FATALEA 아이콘이 생겨.']
+    :['크롬 오른쪽 위 <b>⋮</b> 메뉴를 눌러.','<b>앱 설치</b> 또는 <b>홈 화면에 추가</b>를 골라.','<b>설치</b>를 누르면 홈 화면에 FATALEA 아이콘이 생겨.'];
+  modal(`<h2>앱으로 설치</h2><p class="dim" style="font-size:16px;margin:0 0 10px;line-height:1.4">설치하면 주소창 없이 전체 화면으로 열리고, 한 번 연 뒤에는 인터넷이 없어도 혼자 하기는 돼.</p><ol style="font-size:18px;line-height:1.5;margin:0 0 6px;padding-left:22px">${steps.map(x=>`<li>${x}</li>`).join('')}</ol>${PWA.ios?'<p class="dim" style="font-size:14px;margin:6px 0 0">아이폰은 Safari에서만 설치할 수 있어.</p>':''}<div class="row" style="justify-content:flex-end;margin-top:12px"><button class="btn gold" onclick="closeModal()">알겠어</button></div>`)}
 function howTo(){modal(`<h2>게임 방법</h2><div style="font-size:17px;line-height:1.55">
 <p>· 힘·민첩·행운·지식을 주사위로 정하고, 코인 토스로 5번째 스탯을 정한다. +면 신성(WIS), −면 타락(COR). 이걸로 고를 수 있는 직업이 갈린다.</p>
 <p>· 클래스(S~E)에 따라 1.5배 보너스를 받을 스탯을 고른다. S는 5개, E는 없음.</p>
@@ -1630,9 +1702,14 @@ function lobby(){
    <nav class="nav">${TABS.map((t,i)=>`<button class="${i===TAB?'on':''}" data-t="${i}">${navIco(i)}<span>${t}</span></button>`).join('')}</nav>`;
   requestAnimationFrame(()=>{const c=$('.lbg',L);if(c)drawBG(c,lobbyArea(),200,TAB===3&&TOWN?TOWN:null)});
   $$('[data-t]',L).forEach(b=>b.onclick=()=>{TAB=+b.dataset.t;if(TAB!==3)TOWN=null;lobby()});
-  $('#opt').onclick=()=>{modal(`<h2>메뉴</h2><div style="display:grid;gap:8px"><button class="btn" id="o1">게임 방법</button><button class="btn" id="o2">타이틀로</button><button class="btn" onclick="closeModal()">닫기</button></div><p class="dim" style="font-size:14px;margin:10px 0 0">진행 상황은 자동 저장돼. 이 브라우저에만 남아.</p>`);$('#o1').onclick=howTo;$('#o2').onclick=()=>{closeModal();title()}};
+  $('#opt').onclick=()=>{modal(`<h2>메뉴</h2><div style="display:grid;gap:8px"><button class="btn" id="o3">이름 바꾸기</button><button class="btn" id="o1">게임 방법</button><button class="btn" id="o2">타이틀로</button><button class="btn" onclick="closeModal()">닫기</button></div><p class="dim" style="font-size:14px;margin:10px 0 0">진행 상황은 자동 저장돼. 이 브라우저에만 남아.</p>`);$('#o1').onclick=howTo;$('#o3').onclick=renameC;$('#o2').onclick=()=>{closeModal();title()}};
   const ct=$('#ct');[tabMap,tabGear,tabCards,tabTown,tabInfo][TAB](ct);if(y)ct.scrollTop=y;
 }
+function renameC(){
+  const m=modal(`<h2>이름 바꾸기</h2><label for="rnm" class="dim" style="font-size:15px">새 이름 (최대 10자)</label><input class="name" id="rnm" maxlength="10" value="${esc(C.name)}" autocomplete="off" style="margin-top:6px"><p class="svmsg" id="rmsg" role="status" style="color:var(--hp)"></p><div class="row" style="justify-content:flex-end;margin-top:8px"><button class="btn" id="rNo">취소</button><button class="btn gold" id="rOk">바꾸기</button></div>`);
+  const inp=$('#rnm',m),go=()=>{const v=inp.value.replace(/\s+/g,' ').trim();if(!v){$('#rmsg',m).textContent='이름을 적어줘.';inp.focus();return}if(v===C.name){closeModal();return}
+    C.name=v;save();closeModal();lobby()};
+  $('#rNo',m).onclick=closeModal;$('#rOk',m).onclick=go;inp.onkeydown=e=>{if(e.key==='Enter')go()};inp.oninput=()=>{$('#rmsg',m).textContent=''};setTimeout(()=>{inp.focus();inp.select()},30)}
 /* --- 모험 --- */
 function tabMap(ct){
   ct.innerHTML=`<div class="win mpcard" style="margin-bottom:12px"><div class="medal" style="width:48px;height:48px">${emb(C.job,40)}</div><div><b style="font-weight:400;font-size:19px">멀티 플레이</b><div class="dim" style="font-size:14px">최대 6명이 함께 싸워. 방장이 스테이지를 정해.</div></div><button class="btn gold" id="goMP">입장</button></div><div class="world">${MAPS.map((m,i)=>{const lock=i>0&&C.lv<mapLv[i];return `<button class="stop ${i===MAPI?'on':''} ${lock?'lock':''}" data-m="${i}"><span class="mk px">${i+1}</span><span class="mn">${m[0]}</span><span class="ml dim">${i?'Lv.'+mapLv[i]+(i===4?' · 80 클리어':''):'시작'}</span></button>`}).join('<i class="road"></i>')}</div>`
@@ -1726,6 +1803,8 @@ function detail(el){const k=GSEL;let h='';
 const CORD=['1-1','1-2','1-3','1-4','1-5','2-1','2-2','2-3','2-4','2-5','3-1','3-2','3-3','3-4','4-1','4-2','4-3','5-1','5-2'];
 const CANIM=['4-1','4-2','4-3','5-1','5-2'];
 const cimg=(k,cls='')=>CANIM.includes(k)?`<i class="cimg anim ${cls}" style="background-position:0% ${CANIM.indexOf(k)/(CANIM.length-1)*100}%"></i>`:`<i class="cimg ${cls}" style="background-position:${CORD.indexOf(k)/(CORD.length-1)*100}% 0"></i>`;
+function cardRev(code,who){const f=$('#fld');if(!f||!CARDS[code])return;$$('.crev',f).forEach(x=>x.remove());const [n,r]=CARDS[code];const el=document.createElement('div');el.className='crev';el.style.setProperty('--rc',RCOL[r]);
+  el.innerHTML=`<div class="who">${esc(who)}</div><div class="card"><div class="fr" style="--rc:${RCOL[r]}">${cimg(code)}<span class="st">${'★'.repeat(r)}</span></div></div><div class="cn">${esc(n)}</div>`;f.appendChild(el);setTimeout(()=>el.remove(),1900)}
 function cardEl(code,{w}={}){const [n,r,d]=CARDS[code];return `<div class="fr" style="--rc:${RCOL[r]}">${cimg(code)}<span class="st">${'★'.repeat(r)}</span></div><div class="nm">${n}</div>${w?'':`<div class="ds">${d}</div>`}`}
 function cardArt(root){return;$$('[data-art]',root).forEach(el=>{const code=el.dataset.art,key=`c${cfxKey(code)}_p`,f=D.fx[key];const r=el.getBoundingClientRect();if(!r.width||!f)return;const mid=Math.floor(f.n*.55),dw=r.width*1.15,dh=dw*f.h/f.w;el.style.backgroundImage=`url("fx/${key}.png")`;el.style.backgroundSize=`${f.n*dw}px ${dh}px`;el.style.backgroundPosition=`${-mid*dw+(r.width-dw)/2}px ${-(f.an[1]/f.h*dh-r.height/2)}px`;const hu=cfxHue(code);if(hu&&!el.closest('.no'))el.style.filter=`hue-rotate(${hu}deg)`})}
 function tabCards(ct){
@@ -1749,18 +1828,47 @@ function tabTown(ct){
   if(!TOWN){ct.innerHTML=`<div class="rib">마을</div><p class="dim" style="font-size:15px;margin:0 0 10px">여정 중간중간 들를 수 있는 마을이야. 소재로 장비를 만들고, 스킬을 수련하고, 특수한 소재를 얻을 수 있어.</p>${TOWNS.map(townCard).join('')}<div class="win"><div class="rib">소재 주머니</div><div class="matbar" style="margin:0">${matBar()}</div><p class="dim" style="font-size:14px;margin:8px 0 0">몬스터를 쓰러뜨리면 맵마다 다른 소재를 얻어. 태초 마을 늑대 가죽 · 국경 단단한 뼈 · 마수의 숲 마수의 송곳니 · 극한의 산맥 재앙의 비늘 · 마왕성 마족의 뿔</p></div>`;
     requestAnimationFrame(()=>$$('canvas[data-tb]',ct).forEach(c=>drawTown(c,TOWNS.find(t=>t.id===c.dataset.tb))));$$('[data-town]',ct).forEach(b=>b.onclick=()=>openTown(b.dataset.town));return}
   const t=TOWNS.find(x=>x.id===TOWN);
-  ct.innerHTML=`<div class="tban"><canvas class="bg" id="tbg"></canvas><div class="bsh"></div><button class="btn sm back" id="tBack">마을 목록</button><div class="tt2"><span class="rib">${t.n}</span>${t.sub} · ${t.en}</div></div><div class="matbar">${matBar()}</div><div class="fac">${FAC[t.id]()}</div>`;
-  requestAnimationFrame(()=>drawTown($('#tbg'),t));$('#tBack').onclick=()=>{TOWN=null;lobby()};bindFac(ct);
+  const fs=FACS[t.id],fi=Math.min(FI[t.id]||0,fs.length-1),f=fs[fi];
+  ct.innerHTML=`<div class="tban"><canvas class="bg" id="tbg"></canvas><div class="bsh"></div><button class="btn sm back" id="tBack">마을 목록</button><div class="tt2"><span class="rib">${t.n}</span>${t.sub} · ${t.en}</div></div>
+   ${fs.length>1?`<div class="fseg" role="tablist" aria-label="${t.n} 시설">${fs.map((x,i)=>`<button role="tab" aria-selected="${i===fi}" class="${i===fi?'on':''}" data-fi="${i}"><b>${x.n}</b><span>${x.sub}</span></button>`).join('')}</div>`:''}
+   <div class="fwin"><div class="fhd">${fs.length>1?'':`<div class="rib">${f.n}</div>`}<p>${f.d}</p></div>${f.mats.length?`<div class="fwal"><span class="fwl">보유 소재</span>${f.mats.map(k=>`<span class="rq">${matIco(k)}${MATS[k][0]} <b>${C.mat[k]||0}</b></span>`).join('')}</div>`:''}<div class="flist">${f.h()}</div></div>`;
+  requestAnimationFrame(()=>drawTown($('#tbg'),t));$('#tBack').onclick=()=>{TOWN=null;lobby()};
+  $$('[data-fi]',ct).forEach(b=>b.onclick=()=>{FI[t.id]=+b.dataset.fi;const c=$('#ct');lobby();const n=$('#ct');if(n)n.scrollTop=Math.min(n.scrollTop,$('.tban',n).offsetHeight)});
+  $$('[data-af]',ct).forEach(b=>b.onclick=()=>{AF=b.dataset.af;lobby()});bindFac(ct);
 }
-const FAC={
- anvil:()=>`<div class="win"><div class="rib">세공소</div><p class="dim" style="font-size:15px;margin:0 0 8px">소재로 악세서리를 만든다. 만든 악세서리는 장비창에서 장착하고 골드로 강화해.</p><div class="list">${Object.keys(ACC).map(id=>{const own=id in C.inv,q=ACC_RECIPE(id),lock=C.cleared<ACC[id].req;return `<div class="li2">${accIco(id,30)}<div class="tx"><b>${accName(id,C)}</b><span>${accEff(id,0,C)}</span>${own||lock?'':reqHtml(q)}${lock?`<span>스테이지 ${ACC[id].req} 클리어 후 제작 가능</span>`:''}</div>${own?'<span class="dim">보유</span>':`<button class="btn gold sm" data-craft="${id}" ${!lock&&canPay(q)?'':'disabled'}>제작</button>`}</div>`}).join('')}</div></div>
-  <div class="win"><div class="rib">소재 상인</div><p class="dim" style="font-size:15px;margin:0 0 8px">남는 소재를 골드로 판다.</p><div class="list">${Object.keys(SELL).map(k=>`<div class="li2">${matIco(k)}<div class="tx"><b>${MATS[k][0]} · ${C.mat[k]||0}개</b><span>개당 ${SELL[k]} G</span></div><button class="btn sm" data-sell="${k}" data-n="1" ${(C.mat[k]||0)>=1?'':'disabled'}>1개</button><button class="btn sm" data-sell="${k}" data-n="10" ${(C.mat[k]||0)>=10?'':'disabled'}>10개</button></div>`).join('')}</div></div>`,
- silver:()=>{const w=C.w,ready=w.g===3&&w.e>=10,q=ready?wReq():null;
-  return `<div class="win"><div class="rib">무기 공방</div><div class="li2">${itemIco('w',48)}<div class="tx"><b>${wName(C)} +${w.e}</b><span>${w.g>=4?'이미 전설 이상의 무기를 가지고 있어.':ready?'아르카나 무기를 전설 무기 리베라타로 다시 벼릴 수 있어.':'아르카나(고대) 무기를 +10까지 강화해 오면 전설 무기 리베라타로 벼려준다.'}</span>${ready?reqHtml(q):''}${ready&&C.cleared<GATE[4]?`<span>스테이지 ${GATE[4]} 대장을 쓰러뜨려야 해.</span>`:''}</div>${ready?`<button class="btn gold sm" id="legUp" ${C.cleared>=GATE[4]&&canPay(q)?'':'disabled'}>리베라타 획득</button>`:''}</div></div>
-  <div class="win"><div class="rib">마나 상점</div><div class="li2">${matIco('x1')}<div class="tx"><b>마나 결정 · ${C.mat.x1||0}개</b><span>전설 승급과 스킬 수련에 쓴다.</span>${reqHtml(RECIPE.x1)}</div><button class="btn gold sm" data-mk="x1" ${canPay(RECIPE.x1)?'':'disabled'}>만들기</button></div></div>
-  <div class="win"><div class="rib">스킬 수련장</div><p class="dim" style="font-size:15px;margin:0 0 8px">레벨마다 스킬 피해·회복량 +10% (최대 Lv.5)</p><div class="list">${JOBS[C.job].sk.map((s,i)=>{const lv=C.skl[i],q=skReq(i);return `<div class="li2"><span class="skl px">Lv${lv}</span><div class="tx"><b>${i+1}차 · ${s.n}</b><span>지금 ×${(1+.1*(lv-1)).toFixed(1)}</span>${lv<5?reqHtml(q):''}</div>${lv<5?`<button class="btn gold sm" data-sk="${i}" ${canPay(q)?'':'disabled'}>수련</button>`:'<span class="dim px" style="font-size:10px">MAX</span>'}</div>`}).join('')}</div></div>`},
- abaddon:()=>`<div class="win"><div class="rib">마계 시장</div><p class="dim" style="font-size:15px;margin:0 0 8px">마족의 소재로 신화·초월 무기에 필요한 재료를 만든다.</p><div class="list">${['x2','x3'].map(k=>`<div class="li2">${matIco(k)}<div class="tx"><b>${MATS[k][0]} · ${C.mat[k]||0}개</b><span>${k==='x2'?'신화 승급·신화/초월 강화 재료':'초월 승급 재료. 재앙의 용과 수문장 발로르에게서도 얻는다.'}</span>${reqHtml(RECIPE[k])}</div><button class="btn gold sm" data-mk="${k}" ${canPay(RECIPE[k])?'':'disabled'}>만들기</button></div>`).join('')}</div></div>
-  <div class="win"><div class="rib">왕좌로 가는 길</div><div class="li2">${itemIco('w',48)}<div class="tx"><b>${wName(C)} +${C.w.e}</b><span>${C.w.g>=6?'초월 무기를 얻었다. 마왕의 왕좌로 가는 길이 열렸다.':'초월 무기 파탈리스를 손에 넣어야 마왕의 왕좌(스테이지 100)에 들어갈 수 있다. 승급은 장비창에서 한다.'}</span></div></div></div>`
+let FI={},AF='all';
+const shopRow=({ic,col,nm,ds,cost,act,note,cls=''})=>`<div class="shopi ${cls}"><div class="ib" style="--ic:${col||'#3b3157'}">${ic}</div><div class="tx"><b>${nm}</b>${ds?`<span>${ds}</span>`:''}</div><div class="act">${act||''}</div>${cost||note?`<div class="cost">${cost||''}${note?`<span class="nt">${note}</span>`:''}</div>`:''}</div>`;
+const own=t=>`<span class="ownb">${t}</span>`;
+const costH=q=>{if(!q)return'';const p=[];if(q.gold)p.push(`<span class="rq ${C.gold>=q.gold?'':'no'}"><img class="pi" src="${ICO.coin}" alt="">${fmt(q.gold)}</span>`);for(const k in q.m||{})if(q.m[k]){const h=C.mat[k]||0;p.push(`<span class="rq ${h>=q.m[k]?'':'no'}" title="보유 ${h}개">${matIco(k)}${MATS[k][0]} ×${q.m[k]}${h<q.m[k]?` <em>(${q.m[k]-h} 부족)</em>`:''}</span>`)}return p.join('')};
+const FACS={
+ anvil:[
+  {n:'세공소',sub:'악세서리 제작',d:'소재로 악세서리를 만든다. 만든 악세서리는 장비창에서 장착하고 골드로 강화해.',mats:['m0','m1','m3','x3'],h:()=>{
+    const ids=Object.keys(ACC).filter(id=>AF==='all'||ACC[id].slot===AF);
+    const ord=ids.map(id=>[id,id in C.inv?2:C.cleared<ACC[id].req?1:0]).sort((a,b)=>a[1]-b[1]).map(x=>x[0]);
+    const n=sl=>Object.keys(ACC).filter(id=>ACC[id].slot===sl&&!(id in C.inv)).length;
+    return `<div class="fchips" role="group" aria-label="종류">${[['all','전체'],['R','반지'],['N','목걸이'],['Br','팔찌']].map(([k,l])=>`<button class="${AF===k?'on':''}" data-af="${k}">${l}${k!=='all'&&n(k)?` <i>${n(k)}</i>`:''}</button>`).join('')}</div>`+
+    ord.map(id=>{const owned=id in C.inv,q=ACC_RECIPE(id),lock=C.cleared<ACC[id].req;
+      return shopRow({ic:accIco(id,30),col:gemCol(id),nm:accName(id,C),ds:accEff(id,0,C),cls:owned?'done':lock?'locked':'',
+        cost:owned||lock?'':costH(q),note:lock?`스테이지 ${ACC[id].req} 클리어 후 제작 가능`:'',
+        act:owned?own('보유'):`<button class="btn gold sm" data-craft="${id}" ${!lock&&canPay(q)?'':'disabled'}>제작</button>`})}).join('')}},
+  {n:'소재 상인',sub:'남는 소재 판매',d:'남는 소재를 골드로 판다. 승급에 쓸 소재는 남겨둬.',mats:[],h:()=>Object.keys(SELL).map(k=>{const have=C.mat[k]||0;
+    return shopRow({ic:matIco(k),col:MATS[k][1],nm:`${MATS[k][0]}`,ds:`보유 ${have}개 · 개당 ${SELL[k]} G`,cls:have?'':'done',
+      cost:`<span class="nt2">${have?`전부 팔면 <b>${fmt(have*SELL[k])} G</b>`:'팔 소재가 없어'}</span><div class="sellb"><button class="btn sm" data-sell="${k}" data-n="1" ${have>=1?'':'disabled'}>1개</button><button class="btn sm" data-sell="${k}" data-n="10" ${have>=10?'':'disabled'}>10개</button><button class="btn sm gold" data-sell="${k}" data-n="${have}" ${have>=1?'':'disabled'}>전부</button></div>`})}).join('')}],
+ silver:[
+  {n:'무기 공방',sub:'전설 승급',d:'아르카나(고대) 무기를 +10까지 강화해 오면 전설 무기 리베라타로 벼려준다.',mats:['m2','x1'],h:()=>{const w=C.w,ready=w.g===3&&w.e>=10,q=ready?wReq():null,gate=ready&&C.cleared<GATE[4];
+    return shopRow({ic:itemIco('w',40),col:WG[w.g][2],nm:`${wName(C)} +${w.e}`,ds:w.g>=4?'이미 전설 이상의 무기를 가지고 있어.':ready?'리베라타로 다시 벼릴 수 있어.':`아르카나 무기 +10이 필요해. 지금 ${WG[w.g][0]} +${w.e}.`,cls:w.g>=4?'done':ready?'':'locked',
+      cost:ready?costH(q):'',note:gate?`스테이지 ${GATE[4]} 대장을 쓰러뜨려야 해.`:'',
+      act:w.g>=4?own('완료'):ready?`<button class="btn gold sm" id="legUp" ${!gate&&canPay(q)?'':'disabled'}>승급</button>`:''})}},
+  {n:'마나 상점',sub:'마나 결정',d:'마수의 송곳니로 마나 결정을 만든다. 전설 승급과 스킬 수련에 쓴다.',mats:['m2','x1'],h:()=>shopRow({ic:matIco('x1'),col:MATS.x1[1],nm:'마나 결정',ds:`보유 ${C.mat.x1||0}개`,
+      cost:costH(RECIPE.x1),act:`<button class="btn gold sm" data-mk="x1" ${canPay(RECIPE.x1)?'':'disabled'}>만들기</button>`})},
+  {n:'스킬 수련장',sub:'스킬 레벨업',d:'레벨마다 스킬 피해·회복량 +10%, 최대 Lv.5.',mats:['x1'],h:()=>JOBS[C.job].sk.map((sk,i)=>{const lv=C.skl[i],q=skReq(i),mx=lv>=5;
+    return shopRow({ic:`<span class="skl px">Lv${lv}</span>`,col:mx?'#f2c14e':'',nm:`${i+1}차 · ${sk.n}`,ds:`<span class="pips">${[1,2,3,4,5].map(x=>`<i class="${x<=lv?'on':''}"></i>`).join('')}</span> ×${(1+.1*(lv-1)).toFixed(1)}${mx?'':` → ×${(1+.1*lv).toFixed(1)}`}`,cls:mx?'done':'',
+      cost:mx?'':costH(q),act:mx?own('MAX'):`<button class="btn gold sm" data-sk="${i}" ${canPay(q)?'':'disabled'}>수련</button>`})}).join('')}],
+ abaddon:[
+  {n:'마계 시장',sub:'신화·초월 재료',d:'마족의 소재로 신화·초월 무기에 필요한 재료를 만든다.',mats:['m3','m4','x2','x3'],h:()=>{const w=C.w;
+    return ['x2','x3'].map(k=>shopRow({ic:matIco(k),col:MATS[k][1],nm:MATS[k][0],ds:`보유 ${C.mat[k]||0}개 · ${k==='x2'?'신화 승급, 신화·초월 강화 재료':'초월 승급 재료. 재앙의 용과 수문장 발로르에게서도 얻는다.'}`,
+      cost:costH(RECIPE[k]),act:`<button class="btn gold sm" data-mk="${k}" ${canPay(RECIPE[k])?'':'disabled'}>만들기</button>`})).join('')+
+     `<div class="fnote ${w.g>=6?'ok':''}">${itemIco('w',32)}<div><b>왕좌로 가는 길</b><span>${w.g>=6?'초월 무기를 얻었다. 마왕의 왕좌로 가는 길이 열렸다.':`초월 무기 파탈리스가 있어야 마왕의 왕좌(스테이지 100)에 들어갈 수 있어. 지금 ${WG[w.g][0]} 무기 · 승급은 장비창에서.`}</span></div></div>`}}]
 };
 function bindFac(ct){const re=()=>{save();lobby()};
   $$('[data-craft]',ct).forEach(b=>b.onclick=()=>{const id=b.dataset.craft,q=ACC_RECIPE(id);if(!canPay(q)||id in C.inv)return;pay(q);C.inv[id]=0;if(!C.eq[ACC[id].slot])C.eq[ACC[id].slot]=id;re()});
@@ -1945,7 +2053,7 @@ async function pTurn(act){
     if(dmg)await say(`${s.n}! ${fmt(dmg)} 데미지!${notes.length?' '+notes.join(', ')+'!':''}`,800);else if(notes.length)await say(notes.join(', ')+'!',800);
     return}
   if(act.t==='card'){
-    const k=C.slots[act.i];B.used.push(act.i);await say(`${CARDS[k][0]} 사용!`);
+    const k=C.slots[act.i];B.used.push(act.i);cardRev(k,'카드 사용');await say(`${CARDS[k][0]} 사용!`);
     await playFx(`c${cfxKey(k)}_${orient()}`,{full:true,hue:cfxHue(k),onHit:()=>cardFx(k)});hud();await sleep(300);return}
 }
 const m_n=()=>B.m.n;
@@ -2363,7 +2471,7 @@ async function mpCard(h,pk,p,i,tg){const e=h.e,c=p.c,k=p.cards[i];
     case '5-1':dead.forEach(x=>rev(x,1));msg=`${dead.map(x=>h.P[x].nm).join(', ')} 부활!`;break;
     case '5-2':d=Math.max(1,Math.round(e.hp*.25));e.hp-=d;addSt(p,'B',4);msg=`${fmt(d)} 데미지 · 3턴 강화`;break;
   }
-  await step(`${p.nm}의 ${CARDS[k][0]}! ${msg.trim()}`,{k:'c',w:pk,card:k,d,tg:tgs.filter(x=>x!==pk)},2400)}
+  await step(`${p.nm}의 ${CARDS[k][0]}! ${msg.trim()}`,{k:'c',w:pk,nm:p.nm,card:k,d,tg:tgs.filter(x=>x!==pk)},2900)}
 async function mpAoe(h,lab,mul,o={}){const e=h.e,m=h.m,d={};const dead=[];
   const rv={},rvn=[];let rf=0;
   for(const k of mpAlive()){const p=h.P[k];const v=mpTaken(p,dealt(e,e.atk*mul)*attrMul(m.at,p.c.dAt));p.hp-=v;d[k]=v;if(p.rf>0&&v>0){const r=Math.round(v*.5);e.hp-=r;rf+=r}if(o.st&&p.hp>0)o.st.forEach(([x,du])=>addSt(p,x,du,dealt(e,e.atk)));if(p.hp<=0&&p.immo>0)p.hp=1;if(p.hp<=0){const c=mpRev(p);if(c){rv[k]=c;rvn.push(p.nm+' '+CARDS[c][0])}else{p.hp=0;p.dead=true;dead.push(p.nm)}}}
@@ -2430,7 +2538,7 @@ function mpAnim(ev,g){if(!B||!B.mc)return;const c=B.mc;
       for(const k in ev.d||{}){const el=document.querySelector(`.pm[data-pk="${CSS.escape(k)}"]`);if(el){el.classList.remove('hit');void el.offsetWidth;el.classList.add('hit')}}if(ev.a)shake()};
     if(ev.fx&&(ev.a||mine))pfx(ev.fx,{pal:ev.pal,onHit:fire});else setTimeout(fire,350);if(String(ev.fx).startsWith('u_'))warn()}
   if(ev.k==='c'){const hp=()=>{if(ev.w===MP.me)SFX.card(ev.card);if(ev.d)pop(fmt(ev.d),'big',c.x+rnd(-20,20),c.y-c.d*.3)};
-    if(ev.w===MP.me)playFx(`c${cfxKey(ev.card)}_${orient()}`,{full:true,hue:cfxHue(ev.card),onHit:hp});else{pfx('aura',{pal:'gold'});setTimeout(hp,500)}
+    cardRev(ev.card,ev.w===MP.me?'내 카드':`${ev.nm||'동료'}의 카드`);setTimeout(()=>playFx(`c${cfxKey(ev.card)}_${orient()}`,{full:true,hue:cfxHue(ev.card),onHit:hp}),560);
     if(ev.tg&&ev.tg.includes(MP.me)){setTimeout(()=>{popMe(CARDS[ev.card][0],'heal');const me=$('#me');if(me){me.classList.remove('buffed');void me.offsetWidth;me.classList.add('buffed')}},700)}
     (ev.tg||[]).forEach(k=>{const el=document.querySelector(`.pm[data-pk="${CSS.escape(k)}"]`);if(el){el.classList.remove('buff');void el.offsetWidth;el.classList.add('buff')}})}
   if(ev.k==='m'&&ev.rv&&ev.rv[MP.me]){const k=ev.rv[MP.me];setTimeout(()=>{playFx(`c${k}_${orient()}`,{full:true});popMe('부활','heal')},900)}
@@ -2457,3 +2565,5 @@ addEventListener('pagehide',()=>{if(ROOM)try{ROOM.leave()}catch(e){}});
 /* ===== 시작 ===== */
 loadAll();title();
 </script>
+
+</body></html>
